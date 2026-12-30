@@ -1,0 +1,56 @@
+{
+  "title": "Exact Treewidth and Pathwidth of Long Generalized Petersen Graphs via Monotone Havens",
+  "upload_type": "software",
+  "description": "Self-contained mathematical proof, C++20 certificate generator, standalone Python 3.9+ validators, and machine-checkable certificates proving tw(P(n, k)) = pw(P(n, k)) = 2k + 2 for all integers k >= 2 and n >= 2k^2 + k + 1. Resolves the unit-width interval 2k + 1 <= tw(P(n, k)) <= pw(P(n, k)) <= 2k + 2 of Wang, Cao, Lv, and Lu (EJC 33(1), P1.7, 2026, Theorem 5) by establishing the matching lower bound via a monotone haven of order 2k + 3 and sharpening the sufficient threshold from n >= 8(2k + 2)^2 to n >= 2k^2 + k + 1. Includes 42 verified certificates up to P(2592, 8), classical calibration controls P(5, 2) and P(5, 1), exhaustive literal haven audits, negative mutation controls, and exact threshold-sharpness verification of tw(P(9, 2)) = 5 and tw(P(10, 2)) = 6.",
+  "creators": [
+    {
+      "name": "Lyle, Wayde",
+      "affiliation": "Independent (Isle of Man)",
+      "orcid": "0009-0002-3379-4540"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "treewidth",
+    "pathwidth",
+    "generalized Petersen graphs",
+    "monotone haven",
+    "bramble",
+    "graph theory",
+    "combinatorics",
+    "formal verification",
+    "certificates"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.37236/12892",
+      "scheme": "doi",
+      "relation": "references"
+    },
+    {
+      "identifier": "10.1016/0012-365X(90)90292-P",
+      "scheme": "doi",
+      "relation": "references"
+    },
+    {
+      "identifier": "arXiv:2610.24059v2",
+      "scheme": "arxiv",
+      "relation": "references"
+    },
+    {
+      "identifier": "arXiv:2611.13244v2",
+      "scheme": "arxiv",
+      "relation": "references"
+    },
+    {
+      "identifier": "10.1007/s00373-026-03063-3",
+      "scheme": "doi",
+      "relation": "references"
+    },
+    {
+      "identifier": "10.5281/zenodo.25787632",
+      "scheme": "doi",
+      "relation": "references"
+    }
+  ]
+}
